@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Annangi Charan — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TAP TO BEGIN OVERLAY -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-text">tap to begin</div>
+    <div class="ripple" id="ripple"></div>
+  </div>
+
+  <!-- MAIN PORTFOLIO PAGE -->
+  <main class="resume" id="resume">
+
+    <!-- LEFT: Profile Photo -->
+    <aside class="left-col">
+      <div class="pfp-wrapper">
+        <!-- Replace pfp.jpeg with your own photo inside static/ folder -->
+        <img src="static/pfp.jpeg" alt="Annangi Charan" class="pfp" onerror="this.style.background='#2a2a2a';this.src='';this.alt='AC'" />
+      </div>
+      <div class="contact-block">
+        <a href="mailto:charanannangi515@gmail.com" class="contact-link">charanannangi515@gmail.com</a>
+        <a href="https://github.com/charanannangi/" target="_blank" class="contact-link">github.com/charanannangi</a>
+      </div>
+    </aside>
+
+    <!-- RIGHT: Info -->
+    <section class="right-col">
+      <div class="name-block fade-in">
+        <h1 class="name">Annangi Charan</h1>
+        <span class="title">Student · Developer · AI Enthusiast</span>
+      </div>
+
+      <div class="section fade-in delay-1">
+        <h2 class="section-heading">About</h2>
+        <p class="bio">
+          Second-year <strong>B.Tech student at Vasireddy Venkatadri Institute of Technology (VVIT)</strong>,
+          exploring the intersection of technology and intelligent systems. Passionate about
+          <strong>artificial intelligence</strong> and how it's reshaping the way developers build and think.
+          Always experimenting — whether it's tinkering with <strong>AI tooling</strong>, prompting models,
+          or shipping side projects that blend curiosity with code.
+        </p>
+      </div>
+
+      <div class="section fade-in delay-2">
+        <h2 class="section-heading">Skills</h2>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">AI Prompting</span>
+          <span class="skill">MCP Management</span>
+        </div>
+      </div>
+
+      <div class="section fade-in delay-3">
+        <h2 class="section-heading">Education</h2>
+        <p class="edu-title">B.Tech — Computer Science</p>
+        <p class="edu-sub">VVIT College &nbsp;·&nbsp; Year 2, Sem 2 &nbsp;·&nbsp; 2024–2028</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
